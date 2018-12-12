@@ -1,0 +1,11 @@
+# Overview of Asset Management System
+
+This is a high-level overview of the Asset Management System (AMS) that includes how it came into being and how it has evolved up to this point.
+
+## The idea for AMS
+
+AMS began as an idea for the project brought forth to a Meetup group called "Techies for Good". This group existed to provide programming service to non-profits as a way to "give back" to the community.
+
+The Deerfield Township Administration came to "Techies for Good" saying they had a difficult time managing their fixed assets which required shuffling papers. They were unclear where each of their assets was and who was responsible for them. These assets included mostly vehicles and equipment. The other major asset to be managed was Property which included things like parks.
+
+Vehicle, which included cars, trucks, vans, etc., needed regular maintenance along with a yearly renewal of license plates. Equipment included the same regular maintenance. Both needed to be tracked as to their cost to purchase and the revenue received if they were sold or traded in.
